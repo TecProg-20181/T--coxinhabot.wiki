@@ -1,8 +1,6 @@
 Welcome to the coxinhabot wiki!
 
-<p align = "center"> 
 ![Logo](images/bot_logo.png)
-</p>
 
 ## Team
 
