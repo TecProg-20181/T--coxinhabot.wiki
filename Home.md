@@ -7,6 +7,6 @@ Welcome to the coxinhabot wiki!
 | Name |  E-mail  |   Github  |  
 |---|---|---|
 | Gesiel Freitas | @gmail.com | GesielFreitas | 
-| Hugo Martins | @gmail.com | x |
+| Hugo Martins | hugomartins_15@hotmail.com | hugomartins013 |
 | Indiara Duarte | indiara96d@gmail.com | inddiara | 
 | Jhonatan Alves | jhon_fla@hotmail.com | jhonalves |
